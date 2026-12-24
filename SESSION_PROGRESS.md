@@ -3,7 +3,8 @@
 **Date:** November 21, 2026  
 **Repository:** `Raafats-Portofolio`  
 **Current Active Branch:** `main`  
-**Production Branch:** `main`
+**Production Branch:** `main`  
+**Production Note (Dec 24, 2026):** Production was redeployed from the Nov 21 version. The later live version (guestbook, hardware-to-cloud pipeline section) was never pushed to this repository; it remains only in Vercel's deployment history.
 
 ---
 
